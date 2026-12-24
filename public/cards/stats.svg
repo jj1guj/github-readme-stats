@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">JJ1GUJ's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 41, Total Commits  (last year) : 1028, Total PRs: 236, Total Issues: 196, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 41, Total Commits  (last year) : 1033, Total PRs: 236, Total Issues: 196, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 62.88641456791929;
+        stroke-dashoffset: 62.85306410231081;
       }
     }
   
